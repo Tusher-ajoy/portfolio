@@ -55,6 +55,8 @@
   h1{font-size:clamp(40px,9vw,64px); line-height:1.05; letter-spacing:-.035em; margin:0 0 22px; font-weight:750}
   .lead{font-size:19px; color:var(--muted); margin:0 0 14px}
   .lead strong{color:var(--fg); font-weight:600}
+  .status{display:inline-flex; align-items:center; gap:9px; margin:8px 0 0; padding:5px 14px; font-size:14px; color:var(--muted); border:1px solid var(--line); border-radius:99px}
+  .status .dot{width:8px; height:8px; border-radius:50%; background:#22c55e; box-shadow:0 0 0 3px color-mix(in srgb,#22c55e 25%,transparent)}
   .links{display:flex; flex-wrap:wrap; gap:10px 22px; margin-top:28px; font-size:16px}
   .links a{text-decoration:none; border-bottom:1px solid var(--line); padding-bottom:1px; transition:border-color .15s,color .15s}
   .links a:hover{border-color:var(--accent); color:var(--accent)}
@@ -122,6 +124,7 @@
     <h1 class="fade">Tusher Das</h1>
     <p class="lead fade"><strong>Senior Software Engineer</strong> at Brain Station 23. I build scalable backend and full-stack applications for client projects across Europe and the United States.</p>
     <p class="lead fade">My focus is APIs and backend systems in Node.js (NestJS, Fastify) and GraphQL, with React, Vue, PHP and cross-platform mobile apps when a project needs them. I care about clean architecture, performance and reliable CI/CD, and I enjoy mentoring other engineers.</p>
+    <p class="status fade"><span class="dot" aria-hidden="true"></span>Open to remote opportunities</p>
     <div class="links fade">
       <a href="https://github.com/Tusher-ajoy" rel="noopener">GitHub</a>
       <a href="https://www.linkedin.com/in/tusher-das/" rel="noopener">LinkedIn</a>
@@ -199,7 +202,7 @@
 
   <section id="contact" class="contact" aria-labelledby="h-contact">
     <h2 id="h-contact">Contact</h2>
-    <p>Open to interesting conversations about engineering work. The best way to reach me is email.</p>
+    <p>I'm open to remote roles and to interesting conversations about engineering work. The best way to reach me is email.</p>
     <a class="mail" href="mailto:tusherajoy@gmail.com">tusherajoy@gmail.com</a>
   </section>
 </main>
