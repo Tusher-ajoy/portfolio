@@ -35,7 +35,9 @@
   }
   a{color:inherit}
   a:focus-visible,button:focus-visible{outline:2px solid var(--accent); outline-offset:3px; border-radius:4px}
-  .wrap{max-width:680px; margin:0 auto; padding:0 24px}
+  .wrap{max-width:768px; margin:0 auto; padding:0 24px}
+  header .wrap{max-width:1280px}
+  @media (min-width:1024px){ .wrap{padding:0 32px} }
   header{position:sticky; top:0; background:color-mix(in srgb,var(--bg) 88%,transparent); backdrop-filter:blur(10px); z-index:10}
   .bar{display:flex; align-items:center; justify-content:space-between; height:64px}
   .logo{font-weight:700; letter-spacing:-.02em; text-decoration:none}
