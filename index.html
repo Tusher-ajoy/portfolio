@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tusher Das — Senior Software Engineer</title>
+<meta name="description" content="Tusher Das is a Senior Software Engineer in Dhaka, Bangladesh, building scalable backend and full-stack applications with Node.js, NestJS, GraphQL, PHP, React and React Native.">
+<meta name="theme-color" content="#fafaf9" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0c0c0d" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Tusher Das — Senior Software Engineer">
+<meta property="og:description" content="Backend and full-stack engineer. Node.js, NestJS, GraphQL, PHP, React, React Native.">
+<meta property="og:url" content="https://tusher.dev/">
+<meta name="twitter:card" content="summary">
+<link rel="canonical" href="https://tusher.dev/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23111'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-size='34' font-weight='700' text-anchor='middle' fill='%23fff'%3ETD%3C/text%3E%3C/svg%3E">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Tusher Das","jobTitle":"Senior Software Engineer","worksFor":{"@type":"Organization","name":"Brain Station 23"},"url":"https://tusher.dev/","sameAs":["https://github.com/Tusher-ajoy","https://www.linkedin.com/in/tusher-das/"],"address":{"@type":"PostalAddress","addressLocality":"Dhaka","addressCountry":"BD"}}
+</script>
+<style>
+  :root{
+    --bg:#fafaf9; --fg:#18181b; --muted:#62626b; --line:#e4e4e0; --accent:#2f5bea; --chip:#f0f0ec;
+    --font: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  :root[data-theme="dark"]{
+    --bg:#0c0c0d; --fg:#ececea; --muted:#9a9aa3; --line:#26262b; --accent:#8fa8ff; --chip:#18181b;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0; background:var(--bg); color:var(--fg); font-family:var(--font);
+    line-height:1.65; font-size:17px; -webkit-font-smoothing:antialiased;
+    transition:background .25s,color .25s;
+  }
+  a{color:inherit}
+  a:focus-visible,button:focus-visible{outline:2px solid var(--accent); outline-offset:3px; border-radius:4px}
+  .wrap{max-width:680px; margin:0 auto; padding:0 24px}
+  header{position:sticky; top:0; background:color-mix(in srgb,var(--bg) 88%,transparent); backdrop-filter:blur(10px); z-index:10}
+  .bar{display:flex; align-items:center; justify-content:space-between; height:64px}
+  .logo{font-weight:700; letter-spacing:-.02em; text-decoration:none}
+  nav{display:flex; align-items:center; gap:22px; font-size:15px}
+  nav a{color:var(--muted); text-decoration:none; transition:color .15s}
+  nav a:hover{color:var(--fg)}
+  .toggle{
+    background:none; border:1px solid var(--line); color:var(--fg); width:34px; height:34px;
+    border-radius:50%; cursor:pointer; display:grid; place-items:center; font-size:15px; padding:0;
+  }
+  .toggle:hover{border-color:var(--muted)}
+  main{padding-bottom:40px}
+  .hero{padding:72px 0 56px}
+  .eyebrow{font-family:var(--mono); font-size:13px; color:var(--muted); letter-spacing:.04em; text-transform:uppercase; margin:0 0 14px}
+  h1{font-size:clamp(40px,9vw,64px); line-height:1.05; letter-spacing:-.035em; margin:0 0 22px; font-weight:750}
+  .lead{font-size:19px; color:var(--muted); margin:0 0 14px}
+  .lead strong{color:var(--fg); font-weight:600}
+  .links{display:flex; flex-wrap:wrap; gap:10px 22px; margin-top:28px; font-size:16px}
+  .links a{text-decoration:none; border-bottom:1px solid var(--line); padding-bottom:1px; transition:border-color .15s,color .15s}
+  .links a:hover{border-color:var(--accent); color:var(--accent)}
+  section{padding:44px 0; border-top:1px solid var(--line)}
+  h2{font-family:var(--mono); font-size:13px; font-weight:500; color:var(--muted); text-transform:uppercase; letter-spacing:.08em; margin:0 0 26px}
+  .role{display:grid; grid-template-columns:150px 1fr; gap:6px 24px; margin-bottom:30px}
+  .role:last-child{margin-bottom:0}
+  .when{font-size:14px; color:var(--muted); font-family:var(--mono); padding-top:3px}
+  .role h3{margin:0; font-size:17px; font-weight:600; letter-spacing:-.01em}
+  .role p{margin:6px 0 0; color:var(--muted); font-size:16px}
+  .tags{display:flex; flex-wrap:wrap; gap:6px; margin-top:10px}
+  .tag{font-size:12.5px; font-family:var(--mono); background:var(--chip); border:1px solid var(--line); padding:2px 9px; border-radius:99px; color:var(--muted)}
+  .skills{display:grid; gap:18px}
+  .skill-row{display:grid; grid-template-columns:150px 1fr; gap:6px 24px}
+  .skill-row dt{font-size:14px; color:var(--muted); font-family:var(--mono); padding-top:2px}
+  .skill-row dd{margin:0}
+  .small-list{margin:0; padding:0; list-style:none; display:grid; gap:10px}
+  .small-list li{display:grid; grid-template-columns:150px 1fr; gap:6px 24px}
+  .small-list span:first-child{font-size:14px; color:var(--muted); font-family:var(--mono); padding-top:2px}
+  .contact p{margin:0 0 18px; color:var(--muted)}
+  .mail{font-size:clamp(20px,5vw,26px); font-weight:600; letter-spacing:-.02em; text-decoration:none; border-bottom:2px solid var(--accent)}
+  .mail:hover{color:var(--accent)}
+  footer{border-top:1px solid var(--line); padding:26px 0 40px; font-size:14px; color:var(--muted)}
+  footer .wrap{display:flex; justify-content:space-between; gap:12px; flex-wrap:wrap}
+  @media (max-width:560px){
+    body{font-size:16px}
+    nav a.hide-sm{display:none}
+    .role,.skill-row,.small-list li{grid-template-columns:1fr}
+    .hero{padding-top:48px}
+  }
+  .fade{opacity:0; transform:translateY(8px); animation:in .6s ease forwards}
+  .fade:nth-child(2){animation-delay:.08s}.fade:nth-child(3){animation-delay:.16s}.fade:nth-child(4){animation-delay:.24s}
+  @keyframes in{to{opacity:1; transform:none}}
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    .fade{animation:none; opacity:1; transform:none}
+    body{transition:none}
+  }
+</style>
+<script>
+  (function(){
+    var t=null;
+    try{t=localStorage.getItem('theme')}catch(e){}
+    if(!t){t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'}
+    document.documentElement.setAttribute('data-theme',t);
+  })();
+</script>
+</head>
+<body>
+<header>
+  <div class="wrap bar">
+    <a class="logo" href="#top" aria-label="Tusher Das, back to top">tusher.dev</a>
+    <nav aria-label="Primary">
+      <a class="hide-sm" href="#experience">Experience</a>
+      <a class="hide-sm" href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+      <button class="toggle" id="theme" type="button" aria-label="Toggle light and dark theme" title="Toggle theme"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3v18" /><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg></button>
+    </nav>
+  </div>
+</header>
+
+<main id="top" class="wrap">
+  <div class="hero">
+    <p class="eyebrow fade">Dhaka, Bangladesh</p>
+    <h1 class="fade">Tusher Das</h1>
+    <p class="lead fade"><strong>Senior Software Engineer</strong> at Brain Station 23. I build scalable backend and full-stack applications for client projects across Europe and the United States.</p>
+    <p class="lead fade">My focus is APIs and backend systems in Node.js (NestJS, Fastify) and GraphQL, with React, Vue, PHP and cross-platform mobile apps when a project needs them. I care about clean architecture, performance and reliable CI/CD, and I enjoy mentoring other engineers.</p>
+    <div class="links fade">
+      <a href="https://github.com/Tusher-ajoy" rel="noopener">GitHub</a>
+      <a href="https://www.linkedin.com/in/tusher-das/" rel="noopener">LinkedIn</a>
+      <a href="mailto:tusherajoy@gmail.com">Email</a>
+    </div>
+  </div>
+
+  <section id="experience" aria-labelledby="h-exp">
+    <h2 id="h-exp">Experience</h2>
+
+    <div class="role">
+      <div class="when">Nov 2026 — Now</div>
+      <div>
+        <h3>Senior Software Engineer I · Brain Station 23</h3>
+        <p>Lead technical implementation and architecture decisions, set coding standards, mentor engineers, and own technical delivery, including estimation, CI/CD and proofs of concept for presales.</p>
+        <div class="tags"><span class="tag">Architecture</span><span class="tag">PHP (Yii, Moodle)</span><span class="tag">Databases</span><span class="tag">CI/CD</span></div>
+      </div>
+    </div>
+
+    <div class="role">
+      <div class="when">Jan 2025 — Nov 2026</div>
+      <div>
+        <h3>Software Engineer II · Brain Station 23</h3>
+        <p>Led features for large-scale client projects in Europe and the U.S., improved performance through refactoring and database optimization, and built mobile apps with Ionic and React Native.</p>
+        <div class="tags"><span class="tag">NestJS</span><span class="tag">Fastify</span><span class="tag">Apollo GraphQL</span><span class="tag">Vue.js</span><span class="tag">Ionic</span><span class="tag">React Native</span></div>
+      </div>
+    </div>
+
+    <div class="role">
+      <div class="when">Jul 2024 — Dec 2024</div>
+      <div>
+        <h3>Software Engineer I · Brain Station 23</h3>
+        <p>Built and maintained backend services in Node.js with FeathersJS and frontend features in React.</p>
+        <div class="tags"><span class="tag">Node.js</span><span class="tag">FeathersJS</span><span class="tag">React</span><span class="tag">SQL</span></div>
+      </div>
+    </div>
+
+    <div class="role">
+      <div class="when">Jul 2023 — Jun 2024</div>
+      <div>
+        <h3>Associate Software Engineer · Brain Station 23</h3>
+        <p>Developed web application features with Node.js (FeathersJS) and React, with some PHP.</p>
+      </div>
+    </div>
+
+    <div class="role">
+      <div class="when">Mar 2023 — Jul 2023</div>
+      <div>
+        <h3>Software Engineer Trainee · Brain Station 23</h3>
+        <p>Joined through the company's intensive training programme.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills" aria-labelledby="h-skills">
+    <h2 id="h-skills">Skills</h2>
+    <dl class="skills">
+      <div class="skill-row"><dt>Backend</dt><dd>Node.js, NestJS, Fastify, FeathersJS, TypeScript, GraphQL (Apollo), PHP (Yii, Moodle)</dd></div>
+      <div class="skill-row"><dt>Frontend</dt><dd>React, Vue.js, JavaScript</dd></div>
+      <div class="skill-row"><dt>Mobile</dt><dd>React Native, Ionic</dd></div>
+      <div class="skill-row"><dt>Data</dt><dd>SQL, MySQL, MongoDB, NoSQL, vector databases</dd></div>
+      <div class="skill-row"><dt>Practice</dt><dd>System design, performance optimization, CI/CD, code review, mentoring</dd></div>
+      <div class="skill-row"><dt>AI</dt><dd>Generative AI, LLMs, Amazon Bedrock</dd></div>
+    </dl>
+  </section>
+
+  <section id="more" aria-labelledby="h-more">
+    <h2 id="h-more">Education &amp; certificates</h2>
+    <ul class="small-list">
+      <li><span>Education</span><span>Stamford University Bangladesh</span></li>
+      <li><span>Certificate</span><span>Gen AI E1: Fundamentals, Brain Station 23</span></li>
+      <li><span>Certificate</span><span>Cyber Security and Physical Protection at Workplace, Brain Station 23</span></li>
+    </ul>
+  </section>
+
+  <section id="contact" class="contact" aria-labelledby="h-contact">
+    <h2 id="h-contact">Contact</h2>
+    <p>Open to interesting conversations about engineering work. The best way to reach me is email.</p>
+    <a class="mail" href="mailto:tusherajoy@gmail.com">tusherajoy@gmail.com</a>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© <span id="yr">2026</span> Tusher Das</span>
+    <span>Dhaka, Bangladesh</span>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('yr').textContent = new Date().getFullYear();
+  document.getElementById('theme').addEventListener('click', function(){
+    var cur = document.documentElement.getAttribute('data-theme');
+    var next = cur === 'dark' ? 'light' : 'dark';
+    document.documentElement.setAttribute('data-theme', next);
+    try{ localStorage.setItem('theme', next) }catch(e){}
+  });
+</script>
+</body>
+</html>
