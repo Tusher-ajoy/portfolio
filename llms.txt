@@ -1,0 +1,15 @@
+# Tusher Das
+
+> Senior Software Engineer in Dhaka, Bangladesh, at Brain Station 23. Builds scalable backend and full-stack applications with Node.js, NestJS, Fastify, GraphQL, TypeScript, React, PHP and React Native, for clients in Europe and the U.S. Open to remote roles.
+
+## Links
+- [Portfolio](https://tusher.dev/): experience, skills, education and contact
+- [GitHub](https://github.com/Tusher-ajoy): code and projects
+- [LinkedIn](https://www.linkedin.com/in/tusher-das/): professional profile
+
+## Summary
+- Current role: Senior Software Engineer I at Brain Station 23 (since November 2026); joined as a trainee in March 2023
+- Backend: Node.js, NestJS, Fastify, FeathersJS, GraphQL (Apollo), PHP (Yii, Moodle)
+- Frontend and mobile: React, Vue, Ionic, React Native
+- Data: SQL, MySQL, MongoDB; CI/CD practice
+- Contact: see the Contact section at https://tusher.dev/
