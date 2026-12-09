@@ -32,7 +32,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://tusher.dev/#website","url":"https://tusher.dev/","name":"Tusher Das","inLanguage":"en","publisher":{"@id":"https://tusher.dev/#person"}},{"@type":"ProfilePage","@id":"https://tusher.dev/#profile","url":"https://tusher.dev/","name":"Tusher Das — Senior Software Engineer","isPartOf":{"@id":"https://tusher.dev/#website"},"mainEntity":{"@id":"https://tusher.dev/#person"}},{"@type":"Person","@id":"https://tusher.dev/#person","name":"Tusher Das","jobTitle":"Senior Software Engineer","description":"Senior Software Engineer in Dhaka, Bangladesh, building scalable backend and full-stack applications with Node.js, NestJS, GraphQL, PHP, React and React Native. Open to remote roles.","url":"https://tusher.dev/","image":"https://tusher.dev/og.png","worksFor":{"@type":"Organization","name":"Brain Station 23"},"alumniOf":{"@type":"CollegeOrUniversity","name":"Stamford University Bangladesh"},"knowsAbout":["Node.js","NestJS","Fastify","GraphQL","TypeScript","React","React Native","Ionic","PHP","MongoDB","MySQL","CI/CD","System design"],"sameAs":["https://github.com/Tusher-ajoy","https://www.linkedin.com/in/tusher-das/"],"address":{"@type":"PostalAddress","addressLocality":"Dhaka","addressCountry":"BD"}}]}
+{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://tusher.dev/#website","url":"https://tusher.dev/","name":"Tusher Das","inLanguage":"en","publisher":{"@id":"https://tusher.dev/#person"}},{"@type":"ProfilePage","@id":"https://tusher.dev/#profile","url":"https://tusher.dev/","name":"Tusher Das — Senior Software Engineer","isPartOf":{"@id":"https://tusher.dev/#website"},"mainEntity":{"@id":"https://tusher.dev/#person"}},{"@type":"Person","@id":"https://tusher.dev/#person","name":"Tusher Das","jobTitle":"Senior Software Engineer","description":"Senior Software Engineer in Dhaka, Bangladesh, building scalable backend and full-stack applications with Node.js, NestJS, GraphQL, PHP, React and React Native. Open to remote roles.","url":"https://tusher.dev/","image":"https://tusher.dev/og.png","worksFor":{"@type":"Organization","name":"Brain Station 23"},"alumniOf":{"@type":"CollegeOrUniversity","name":"Stamford University Bangladesh"},"knowsAbout":["Node.js","NestJS","Fastify","GraphQL","TypeScript","React","React Native","Ionic","PHP","MongoDB","MySQL","CI/CD","System design"],"sameAs":["https://github.com/Tusher-ajoy","https://www.linkedin.com/in/tusher-das/"],"address":{"@type":"PostalAddress","addressLocality":"Dhaka","addressCountry":"BD"},"award":["Star Performer, Performance Excellence Award 2026, Brain Station 23","HackerRank 5-star Gold Badge, Problem Solving"]}]}
 </script>
 <style>
   :root{
@@ -86,6 +86,8 @@
   .role p{margin:6px 0 0; color:var(--muted); font-size:16px}
   .tags{display:flex; flex-wrap:wrap; gap:6px; margin-top:10px}
   .tag{font-size:12.5px; font-family:var(--mono); background:var(--chip); border:1px solid var(--line); padding:2px 9px; border-radius:99px; color:var(--muted)}
+  .result{margin:8px 0 0; font-size:15.5px; color:var(--fg)}
+  .result b{font-family:var(--mono); font-size:12.5px; font-weight:500; color:var(--accent); text-transform:uppercase; letter-spacing:.06em; margin-right:8px}
   .skills{display:grid; gap:18px}
   .skill-row{display:grid; grid-template-columns:150px 1fr; gap:6px 24px}
   .skill-row dt{font-size:14px; color:var(--muted); font-family:var(--mono); padding-top:2px}
@@ -128,6 +130,7 @@
     <a class="logo" href="#top" aria-label="Tusher Das, back to top">tusher.dev</a>
     <nav aria-label="Primary">
       <a class="hide-sm" href="#experience">Experience</a>
+      <a class="hide-sm" href="#work">Work</a>
       <a class="hide-sm" href="#skills">Skills</a>
       <a href="#contact">Contact</a>
       <button class="toggle" id="theme" type="button" aria-label="Toggle light and dark theme" title="Toggle theme"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3v18" /><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg></button>
@@ -156,7 +159,7 @@
       <div class="when">Nov 2026 — Now</div>
       <div>
         <h3>Senior Software Engineer I · Brain Station 23</h3>
-        <p>Lead technical implementation and architecture decisions, set coding standards, mentor engineers, and own technical delivery, including estimation, CI/CD and proofs of concept for presales.</p>
+        <p>Lead technical implementation, set coding standards, and mentor engineers with guidance on implementation and design decisions. Contribute to architecture discussions and task estimates, own CI/CD, and build proofs of concept for presales.</p>
         <div class="tags"><span class="tag">Architecture</span><span class="tag">PHP (Yii, Moodle)</span><span class="tag">Databases</span><span class="tag">CI/CD</span></div>
       </div>
     </div>
@@ -165,7 +168,7 @@
       <div class="when">Jan 2025 — Nov 2026</div>
       <div>
         <h3>Software Engineer II · Brain Station 23</h3>
-        <p>Led features for large-scale client projects in Europe and the U.S., improved performance through refactoring and database optimization, and built mobile apps with Ionic and React Native.</p>
+        <p>Led features for large-scale client projects in Europe and the U.S., improved performance through refactoring and database optimization, and built mobile apps with Ionic and React Native. Named a Star Performer in the 2026 Performance Excellence Awards.</p>
         <div class="tags"><span class="tag">NestJS</span><span class="tag">Fastify</span><span class="tag">Apollo GraphQL</span><span class="tag">Vue.js</span><span class="tag">Ionic</span><span class="tag">React Native</span></div>
       </div>
     </div>
@@ -196,6 +199,59 @@
     </div>
   </section>
 
+  <section id="work" aria-labelledby="h-work">
+    <h2 id="h-work">Selected work</h2>
+
+    <div class="role">
+      <div class="when">Reliability</div>
+      <div>
+        <h3>Scheduled notifications for a consumer mobile platform</h3>
+        <p>Daily, monthly and yearly notification jobs were slow and sometimes missed users. I optimised the shared database query behind them, moved the cron worker out of the clustered process so each job runs once, and added structured logs that explain every skipped notification.</p>
+        <p class="result"><b>Result</b>Query roughly 10–20x faster, with no missed notifications reported since.</p>
+        <div class="tags"><span class="tag">TypeScript</span><span class="tag">MongoDB</span><span class="tag">Node.js</span><span class="tag">AWS CloudWatch</span></div>
+      </div>
+    </div>
+
+    <div class="role">
+      <div class="when">Backend · Security</div>
+      <div>
+        <h3>Accreditation platform for a public-sector client</h3>
+        <p>A bilingual system where officials at four jurisdiction levels review applications that contain restricted personal data. I built the review queues and decision rules, role-based dashboards, statutory reports and PDF exports that render Bangla correctly, and fixed access-control findings from security reviews.</p>
+        <p class="result"><b>Result</b>Access scoped by jurisdiction on every query, masked ID data, and a 20,000-row export that stays under 50 MB of extra memory.</p>
+        <div class="tags"><span class="tag">NestJS</span><span class="tag">Next.js</span><span class="tag">PostgreSQL</span><span class="tag">Prisma</span><span class="tag">BullMQ</span><span class="tag">Playwright</span></div>
+      </div>
+    </div>
+
+    <div class="role">
+      <div class="when">Mobile · Solo</div>
+      <div>
+        <h3>White-label e-learning app for Android and iOS</h3>
+        <p>I owned the app on my own. I rebranded an open-source learning-platform mobile app, replaced its login with a direct email and password flow, added screenshot prevention and offline access to secure PDFs, updated the automated tests, and handled signed builds and store submissions.</p>
+        <p class="result"><b>Result</b>Published on both the Google Play Store and the Apple App Store, including helping the client set up their organisation developer accounts.</p>
+        <div class="tags"><span class="tag">Ionic</span><span class="tag">Angular</span><span class="tag">Cordova</span><span class="tag">SQLite</span><span class="tag">Firebase</span></div>
+      </div>
+    </div>
+
+    <div class="role">
+      <div class="when">Architecture</div>
+      <div>
+        <h3>Federated GraphQL microservices for a B2B marketplace</h3>
+        <p>I maintained and extended features across a platform of more than ten domain services behind an Apollo Federation gateway, with a Vue 3 frontend. I also worked on a Fastify, Prisma and Typesense rebuild of the marketplace with a React admin panel.</p>
+        <div class="tags"><span class="tag">NestJS</span><span class="tag">Apollo Federation</span><span class="tag">Kafka</span><span class="tag">MongoDB</span><span class="tag">Fastify</span><span class="tag">Vue.js</span></div>
+      </div>
+    </div>
+
+    <div class="role">
+      <div class="when">Full-stack · Solo</div>
+      <div>
+        <h3>Service-management platform, built from scratch</h3>
+        <p>I designed and built the whole product, from database to UI, early in my career: work-order lifecycle, a network of service providers, mileage-based pricing, geolocation lookup, CSV import from legacy data, and email and SMS notifications.</p>
+        <p class="result"><b>Result</b>Replaced a spreadsheet-and-document workflow with a single system.</p>
+        <div class="tags"><span class="tag">React</span><span class="tag">FeathersJS</span><span class="tag">MongoDB</span><span class="tag">Material UI</span></div>
+      </div>
+    </div>
+  </section>
+
   <section id="skills" aria-labelledby="h-skills">
     <h2 id="h-skills">Skills</h2>
     <dl class="skills">
@@ -209,11 +265,15 @@
   </section>
 
   <section id="more" aria-labelledby="h-more">
-    <h2 id="h-more">Education &amp; certificates</h2>
+    <h2 id="h-more">Awards, education &amp; certificates</h2>
     <ul class="small-list">
-      <li><span>Education</span><span>Stamford University Bangladesh</span></li>
+      <li><span>Award</span><span>Star Performer, Performance Excellence Award 2026, Brain Station 23 (one of about 15–20 recipients in a business unit of 150–180 people)</span></li>
+      <li><span>Award</span><span>HackerRank 5-star Gold Badge, Problem Solving</span></li>
+      <li><span>Education</span><span>B.Sc. in Computer Science and Engineering, Stamford University Bangladesh</span></li>
       <li><span>Certificate</span><span>Gen AI E1: Fundamentals, Brain Station 23</span></li>
       <li><span>Certificate</span><span>Cyber Security and Physical Protection at Workplace, Brain Station 23</span></li>
+      <li><span>Certificate</span><span>HackerRank JavaScript</span></li>
+      <li><span>Certificate</span><span>21st Century Employability Skilling Program, Advanced, EDGE (Bangladesh Computer Council)</span></li>
     </ul>
   </section>
 
